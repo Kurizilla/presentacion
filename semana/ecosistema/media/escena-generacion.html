@@ -42,6 +42,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#fff;user-select
 .beat i.on{color:#fff;border-color:transparent;transform:scale(1.12)}.beat i.dn{background:#E4E7EC;color:#627289;border-color:transparent}
 .beat .tx{margin-left:8px;font-size:22px;font-weight:700;color:#171B21;white-space:nowrap}
 .kc{position:absolute;background:#fff;border:1.5px solid;border-radius:20px}
+#e1b,#e1q{display:flex;flex-direction:column}#e1b .kb,#e1q .kb{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 0 16px}#e1b .kn,#e1q .kn{font-size:58px;line-height:62px;font-weight:800;letter-spacing:-2px}#e1b .kb .xs,#e1q .kb .xs{position:static;text-align:center;margin-top:2px}
 .kh{display:flex;gap:14px;align-items:center;padding:20px 22px 0}.kh .h4,.kh .xs{position:static}.kh .xs{color:#59677D;margin-top:2px}
 .ok{position:absolute;border-radius:50%;background:#00BC7D;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,188,125,.3)}
 .st{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:16px;font-size:15px;font-weight:800;color:#fff;white-space:nowrap}
@@ -247,8 +248,8 @@ ${im('nimbo_happy',410,430,220,'z-index:3','e1n')}<div class="a pill p2" id="e1p
 ${im('editor',786,290,300,'','e1e')}<div class="a pill p2" id="e1el" style="left:794px;top:652px;background:#313945">Equipo editorial de Educación</div>
 <div id="e1belt" style="position:absolute;${P(600,802,584,14)}border-radius:7px;background:#E9EDF3;overflow:hidden"><i id="e1bs" style="position:absolute;left:-40px;top:0;width:700px;height:14px;background:repeating-linear-gradient(90deg,transparent 0 28px,#D5DBE4 28px 40px)"></i></div>
 <div id="e1lg" style="position:absolute;left:728px;top:832px;display:flex;gap:10px">${['ok','edit','no'].map(v=>`<span class="st" data-v="${v}" style="background:#fff;border:1.5px solid ${VD[v][1]};color:${VD[v][1]};gap:6px">${ic(VD[v][0],18,VD[v][1])}${VD[v][2]}</span>`).join('')}</div>
-${card('e1b',1192,300,212,250,'emerald','cloud_done','Banco','De clases',`<div id="e1bc" style="position:absolute;left:0;right:0;top:88px;text-align:center;font-size:72px;line-height:78px;font-weight:800;color:#007A55;letter-spacing:-2px">0</div><div class="xs" style="position:absolute;left:0;right:0;top:174px;text-align:center">objetos listos<br>para el aula</div>`)}
-${card('e1q',1192,566,212,290,'blue','fact_check','Banco','De preguntas de diagnóstico y evaluaciones',`<div id="e1qc" style="position:absolute;left:0;right:0;top:150px;text-align:center;font-size:72px;line-height:78px;font-weight:800;color:#1447E6;letter-spacing:-2px">0</div><div class="xs" style="position:absolute;left:0;right:0;top:234px;text-align:center">preguntas listas<br>para evaluar</div>`)}
+${card('e1b',1192,317,212,248,'emerald','cloud_done','Banco','De clases',`<div class="kb"><div class="kn" id="e1bc" style="color:#007A55">0</div><div class="xs">objetos listos<br>para el aula</div></div>`)}
+${card('e1q',1192,581,212,248,'blue','fact_check','Banco','De preguntas de diagnóstico y evaluaciones',`<div class="kb"><div class="kn" id="e1qc" style="color:#1447E6">0</div><div class="xs">preguntas listas<br>para evaluar</div></div>`)}
 <div id="e1t"></div>`};
   shell(S);const f=$('#e1f'),pp=[381,521,661].map(y=>el('path',{d:`M360 ${y} C400 ${y},396 530,436 530`,stroke:'#DDD0FF','stroke-width':3,fill:'none'},f)),dp=dots(f,9,'#8E51FF');
   const tl_=TL.map(q=>{const d=document.createElement('div');d.className='tile';d.style.left='0';d.style.top='0';d.innerHTML=(q[0]==='q'?'<b style="font-size:52px;line-height:52px;font-weight:800;color:#155DFC">?</b>':ic(q[0],46,'#7008E7'))+'<span class="vd"></span>';$('#e1t').appendChild(d);return d;});
